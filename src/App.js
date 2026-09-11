@@ -1,17 +1,10 @@
-import logo from './logo.svg';
-import './App.css';
-import { BrowserRouter, Routes, Route } from "react-router-dom";
-
+import { Route, Routes } from "react-router-dom";
 import HomeView from "./views/HomeView";
 
-const App = () => {
+export default function App() {
   return (
-  // <BrowserRouter>
-      <Routes>
-          <Route path="/" element={<HomeView />} />
-      </Routes>
-  // </BrowserRouter>
+    <Routes>
+      <Route path="/" element={<HomeView />} />
+    </Routes>
   );
-};
-
-export default App;
+}
